@@ -407,8 +407,12 @@ private fun Step2CollectPaymentView(
                             modifier = Modifier.size(220.dp)
                         )
                         Spacer(Modifier.height(10.dp))
-                        Text("Scan with GPay / PhonePe / Paytm
-UPI: $upiId", color = ClayMuted, fontSize = 11.5.sp, textAlign = TextAlign.Center)
+                        Text(
+                            "Scan with GPay / PhonePe / Paytm\nUPI: $upiId",
+                            color = ClayMuted,
+                            fontSize = 11.5.sp,
+                            textAlign = TextAlign.Center
+                        )
                     } else {
                         Text(
                             "Set your Shop UPI ID in Settings tab to display live dynamic QR codes.",

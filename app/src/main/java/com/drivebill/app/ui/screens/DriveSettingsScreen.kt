@@ -123,8 +123,7 @@ fun DriveSettingsScreen(
                         Text("${biz.driveFolderName}/ Vault", color = ClayInk, fontSize = 15.5.sp, fontWeight = FontWeight.ExtraBold)
                     }
                     Text(
-                        if (uiState.signedInEmail != null) "Connected: ${uiState.signedInEmail}
-${uiState.syncMessage}" else "Not signed in to Google Drive.",
+                        if (uiState.signedInEmail != null) "Connected: ${uiState.signedInEmail}\n${uiState.syncMessage}" else "Not signed in to Google Drive.",
                         color = ClayMuted,
                         fontSize = 12.sp
                     )

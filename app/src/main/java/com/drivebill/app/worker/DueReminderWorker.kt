@@ -102,12 +102,9 @@ suspend fun executeDueDispatch(context: Context, store: LocalVaultStore): String
     var sentCount = 0
     for ((cust, dueAmt) in dueCustomers) {
         val msg = buildString {
-            append("Hello ${cust.name},
-")
-            append("Payment Reminder from ${db.business.shopName}.
-")
-            append("Total Pending Due: Rs.${String.format(Locale.US, "%.2f", dueAmt)}.
-")
+            appendLine("Hello ${cust.name},")
+            appendLine("Payment Reminder from ${db.business.shopName}.")
+            appendLine("Total Pending Due: Rs.${String.format(Locale.US, "%.2f", dueAmt)}.")
             if (db.business.upiId.isNotBlank()) {
                 append("Scan the attached Dynamic UPI QR to pay instantly (auto-verified).")
             }
