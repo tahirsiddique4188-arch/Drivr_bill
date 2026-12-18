@@ -279,8 +279,12 @@ private fun DriveBillAppRoot(
                     onForcePush = { viewModel.triggerAutoSync(immediate = true) },
                     onForcePull = { viewModel.forcePullFromDrive() },
                     onCleanDriveData = { p, a, w -> viewModel.cleanDriveData(p, a, w) },
-                    onOpenNotificationListenerSettings = onOpenNotificationListenerSettings,
-                    onOpenAccessibilitySettings = onOpenAccessibilitySettings,
+                    onOpenNotificationListenerSettings = {
+                        startActivity(Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))
+                    },
+                    onOpenAccessibilitySettings = {
+                        startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
+                    },
                     onSaveBusiness = { profile, logoUri -> viewModel.updateBusinessAndLogo(profile, logoUri) },
                     onSavePdfSettings = { viewModel.updatePdfSettings(it) },
                     onSaveDueAlertSettings = { viewModel.updateDueAlertSettings(it) },
