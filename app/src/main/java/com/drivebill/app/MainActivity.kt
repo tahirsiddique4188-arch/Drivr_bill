@@ -280,10 +280,10 @@ private fun DriveBillAppRoot(
                     onForcePull = { viewModel.forcePullFromDrive() },
                     onCleanDriveData = { p, a, w -> viewModel.cleanDriveData(p, a, w) },
                     onOpenNotificationListenerSettings = {
-                        this@MainActivity.startActivity(Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))
+                        startActivity(Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))
                     },
                     onOpenAccessibilitySettings = {
-                        this@MainActivity.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
+                        startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
                     },
                     onSaveBusiness = { profile, logoUri -> viewModel.updateBusinessAndLogo(profile, logoUri) },
                     onSavePdfSettings = { viewModel.updatePdfSettings(it) },
