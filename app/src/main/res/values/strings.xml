@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriveBill</string>
+    <string name="accessibility_desc">Automatically taps Send in WhatsApp when DriveBill dispatches a paid PDF invoice to a customer.</string>
+</resources>

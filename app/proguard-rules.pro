@@ -1,0 +1,6 @@
+-keep class com.drivebill.app.data.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn com.google.zxing.**
+-dontwarn okhttp3.**
+-dontwarn okio.**
